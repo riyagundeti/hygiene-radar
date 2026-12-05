@@ -12,3 +12,11 @@
 **What:** The first download returned exactly 5,000 businesses.
 **Why it matters:** That equals the API's page size limit, so the data was likely incomplete. Need pagination to fetch all pages.
 
+
+# 06-12-26
+5,761 pulled, 466 removed (no numeric rating), 5,295 remaining
+370 high-risk businesses (6.99%), so the data is imbalanced and needs precision/recall
+"Retailers - other" has the highest rate among large groups (9.1%)
+Small groups give unreliable percentages
+Inspection dates range from 2009 to 2026, with a median of about 1.2 years
+
